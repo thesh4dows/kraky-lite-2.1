@@ -99,4 +99,5 @@ All features are implemented with an educational and experimental focus.
 - Fusion360
 - PlatformIO
 ---
-## Contributing
+## AI disclosure: 
+I've used tools such as Claude to help me trouble shoot some problems that i had in the previous version, and to help me make the firmware.
